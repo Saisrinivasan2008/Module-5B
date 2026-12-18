@@ -18,8 +18,12 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 
 ## 💻 Program
 
-Add code here
+<img width="511" height="440" alt="Screenshot 2026-12-18 133005" src="https://github.com/user-attachments/assets/91eff753-b79a-44e1-8f3e-53c92dee3205" />
+
 
 ## Output
+
+<img width="282" height="193" alt="Screenshot 2026-12-18 133027" src="https://github.com/user-attachments/assets/29f94eb0-45b1-4f2b-81a0-857c758ee8b2" />
+
 
 ## Result
