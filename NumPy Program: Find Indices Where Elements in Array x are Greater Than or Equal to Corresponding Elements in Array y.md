@@ -14,8 +14,14 @@ To write a Python program using **NumPy** that finds the indices where elements 
 
 ## 🧾 Program
 
-Add code here
+<img width="435" height="276" alt="Screenshot 2026-12-18 132224" src="https://github.com/user-attachments/assets/d7b38231-0988-474a-b593-379c88cf0ab0" />
+
+
 
 ## Output
 
+<img width="272" height="100" alt="Screenshot 2026-12-18 132229" src="https://github.com/user-attachments/assets/7dcb165e-dc3f-406d-bf3c-06dd24d3eb49" />
+
+
 ## Result
+Thus the code was runned sucessfully.
