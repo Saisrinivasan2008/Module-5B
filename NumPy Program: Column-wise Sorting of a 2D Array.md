@@ -12,8 +12,14 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
-Add code here
+
+<img width="767" height="407" alt="Screenshot 2026-12-18 132028" src="https://github.com/user-attachments/assets/94b08e07-7d3a-4d51-aa46-5bf7b3d91a7f" />
+
 
 ## Output
 
+<img width="281" height="215" alt="Screenshot 2026-12-18 132036" src="https://github.com/user-attachments/assets/c5971ce6-14ab-48d3-ac46-c7633cda19e3" />
+
+
 ## Result
+Thus the code runned sucessfully.
